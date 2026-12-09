@@ -1,0 +1,6 @@
+# Pose service, in addition to the MASt3R / DUSt3R requirements
+numpy>=1.23
+opencv-python>=4.7
+pillow>=9.0
+torch>=2.0
+torchvision>=0.15

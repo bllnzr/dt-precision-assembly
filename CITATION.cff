@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Digital-Twin-Empowered Precision Robotic Assembly: code"
+type: software
+license: MIT
+repository-code: "https://github.com/bllnzr/dt-precision-assembly"
+authors:
+  - family-names: Nazeer
+    given-names: Bilal
+    affiliation: Heriot-Watt University
+  - family-names: Pradeep
+    given-names: Carol Santhosh
+    affiliation: Heriot-Watt University
+  - family-names: Vargas
+    given-names: Patricia A.
+    affiliation: Heriot-Watt University
+  - family-names: Erden
+    given-names: Mustafa Suphi
+    affiliation: Heriot-Watt University
+  - family-names: Luo
+    given-names: Xichun
+    affiliation: University of Strathclyde
+  - family-names: Kong
+    given-names: Xianwen
+    affiliation: Heriot-Watt University
+# doi: 10.5281/zenodo.XXXXXXX   (add after the first Zenodo release)
+preferred-citation:
+  type: article
+  title: "Digital-Twin-Empowered Precision Robotic Assembly"
+  journal: "Robotics and Computer-Integrated Manufacturing"
+  authors:
+    - family-names: Nazeer
+      given-names: Bilal
+    - family-names: Pradeep
+      given-names: Carol Santhosh
+    - family-names: Vargas
+      given-names: Patricia A.
+    - family-names: Erden
+      given-names: Mustafa Suphi
+    - family-names: Luo
+      given-names: Xichun
+    - family-names: Kong
+      given-names: Xianwen
+  # year, volume and doi: add on acceptance
