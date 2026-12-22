@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this code, please cite the paper below."
+message: "If you use this code, please cite the paper below. If you use the data, please also cite the dataset listed under references."
 title: "Digital-Twin-Empowered Precision Robotic Assembly: code"
 type: software
 license: MIT
@@ -23,7 +23,6 @@ authors:
   - family-names: Kong
     given-names: Xianwen
     affiliation: Heriot-Watt University
-# doi: 10.5281/zenodo.XXXXXXX   (add after the first Zenodo release)
 preferred-citation:
   type: article
   title: "Digital-Twin-Empowered Precision Robotic Assembly"
@@ -42,3 +41,23 @@ preferred-citation:
     - family-names: Kong
       given-names: Xianwen
   # year, volume and doi: add on acceptance
+references:
+  - type: data
+    title: "Digital-Twin-Empowered Precision Robotic Assembly: supplementary data"
+    doi: "10.17861/ca46bd07-6d81-4cd0-9281-34f7f9c04a0f"
+    url: "https://doi.org/10.17861/ca46bd07-6d81-4cd0-9281-34f7f9c04a0f"
+    publisher:
+      name: Heriot-Watt University
+    authors:
+      - family-names: Nazeer
+        given-names: Bilal
+      - family-names: Pradeep
+        given-names: Carol Santhosh
+      - family-names: Vargas
+        given-names: Patricia A.
+      - family-names: Erden
+        given-names: Mustafa Suphi
+      - family-names: Luo
+        given-names: Xichun
+      - family-names: Kong
+        given-names: Xianwen
