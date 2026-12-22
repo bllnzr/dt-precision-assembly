@@ -65,8 +65,10 @@ unity/Scripts/
 
 ## Data
 
-The experimental data are not stored in this repository. They are available at
-**[REPOSITORY NAME] ([DOI/URL])** as `Digital_Twin_Precision_Assembly_Supplementary_Data`:
+The experimental data are not stored in this repository. They are available from the
+Heriot-Watt University research data repository at
+[https://doi.org/10.17861/ca46bd07-6d81-4cd0-9281-34f7f9c04a0f](https://doi.org/10.17861/ca46bd07-6d81-4cd0-9281-34f7f9c04a0f)
+as `Digital_Twin_Precision_Assembly_Supplementary_Data`:
 per-reading pose files for the fixed-pose and repositioned-pose experiments, and per-trial
 summaries and time series for the insertion and collision-monitoring experiments.
 The folder's `README.txt` describes each file, and `data_manifest.csv` lists SHA-256 checksums.
@@ -152,7 +154,8 @@ is required by the logger). Scene units are metres.
 
 ## Citation
 
-If you use this code or data, please cite the paper (see `CITATION.cff`).
+If you use this code or data, please cite the paper (see `CITATION.cff`). If you use the data,
+please also cite the dataset (DOI [10.17861/ca46bd07-6d81-4cd0-9281-34f7f9c04a0f](https://doi.org/10.17861/ca46bd07-6d81-4cd0-9281-34f7f9c04a0f)).
 
 ## Licence
 
