@@ -121,12 +121,18 @@ template built from the reference-image pixels, so the translation is in templat
 converts it to scene units with a calibrated scale. MASt3R is distributed under its own
 non-commercial licence and is not included here.
 
-**Intrinsics and the centre crop.** The experiments matched a 256 × 256 px centre crop of the
-640 × 480 frame but solved PnP with the full-frame intrinsics, so the principal point (and the
-centre of the distortion model) was not shifted by the crop offset. This is the default
-behaviour here, so the paper's camera-only baseline can be reproduced. Beyond a constant
-translation offset absorbed by registration, it adds pose errors that depend on object position
-and tilt, mostly in rotation. Pass `--crop-intrinsics` to use the corrected intrinsics in new work.
+**Camera intrinsics and centre cropping.** The pose estimator uses a
+256 × 256 px centre crop of the original 640 × 480 RGB frame. Before
+solving PnP, the principal point of the calibrated camera intrinsic
+matrix is adjusted by subtracting the horizontal and vertical crop
+offsets. The focal lengths and distortion coefficients remain unchanged.
+This preserves consistency between the image coordinates of the feature
+correspondences and the camera model used for pose estimation.
+
+Crop-adjusted intrinsics are enabled by default (`--crop-intrinsics`),
+consistent with the experimental implementation reported in the paper.
+The optional `--uncorrected-intrinsics` flag is provided for legacy
+compatibility and was not used in the reported experiments.
 
 ### 2. DT (Unity)
 
