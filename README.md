@@ -292,6 +292,7 @@ The following trial IDs are excluded from the completed-run analysis.
 20260703_190226_0020
 20260703_190226_0021
 ```
+These stops were caused by a transient force-sensor malfunction.
 
 The resulting analysis comprises 26 completed nominal executions and
 30 deliberately offset executions.
